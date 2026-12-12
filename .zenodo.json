@@ -1,0 +1,31 @@
+{
+  "title": "Contrast-robust localization of energy-minimizing coarse spaces for stiffened Kirchhoff plates: code and run records",
+  "upload_type": "software",
+  "description": "<p>Code and run records for the article \"Contrast-robust localization of energy-minimizing coarse spaces for stiffened Kirchhoff plates\". The article shows which measurement functionals make energy-minimizing (LOD/gamblet-type) coarse spaces for a clamped Kirchhoff plate with high-contrast stiffener strips localize independently of the contrast, constructs a contrast-stable local lifting into the C1 Bogner-Fox-Schmit space, and proves a qualitative localization theorem. The archive contains the solver (Python, numpy and scipy), one JSON record per run with the source hashes, the script that regenerates the tables from the records, exact-arithmetic certificates for two interpolation constants.</p><p>Code: MIT licence. Run records: CC BY 4.0.</p>",
+  "creators": [
+    {
+      "name": "Ranjan, Kumar Kaushik",
+      "affiliation": "Department of Mechanical Engineering, Tolani Maritime Institute"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "numerical homogenization",
+    "localized orthogonal decomposition",
+    "high contrast",
+    "Kirchhoff plate",
+    "Bogner-Fox-Schmit element",
+    "operator-adapted wavelets"
+  ],
+  "version": "1.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "publication_date": "2026-12-12",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/kkr12334/stiffened-plate-coarse-spaces",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

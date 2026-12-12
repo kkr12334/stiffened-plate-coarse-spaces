@@ -1,0 +1,17 @@
+# LaTeX build files (the run logs in runs*/ are data and are kept)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.spl
+paper/*.synctex.gz
+build/
+tools/tables/
+__pycache__/
+*.pyc
+paper/anm/*.aux
+paper/anm/*.log
+paper/anm/*.out
+paper/anm/*.spl
+paper/anm/*.toc
+paper/anm/*.synctex.gz

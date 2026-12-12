@@ -1,0 +1,4 @@
+[../runs2/K1_M1Q_k1.json] n=64516 m=912 condS=2.86e+06 ideal V1affine=1.45e-09 uniform=3.21e-09 smooth=2.70e-05 patch=1.17e-02 fineres=7.8e-10 (77.5s)
+ ell=3 loc V1affine=2.672e-03 uniform=2.347e-03 smooth=2.274e-03 patch=1.196e-02 | diff V1affine=2.67e-03 uniform=2.35e-03 smooth=2.27e-03 patch=2.44e-03 | PhiPsi-I=1.8e-15 kkt=2.2e-15/3.0e-15 cond=2.86e+06/1.21e+06 supp={'max_cheb_radius': 5, 'mean_support_cells_over_nc2': 0.3301809210526316, 'nnz_over_nm': 0.32634249643499286} (270.9s)
+ ell=4 loc V1affine=6.464e-04 uniform=6.075e-04 smooth=5.974e-04 patch=1.167e-02 | diff V1affine=6.46e-04 uniform=6.07e-04 smooth=5.96e-04 patch=6.02e-04 | PhiPsi-I=1.6e-15 kkt=2.1e-15/3.2e-15 cond=2.86e+06/1.21e+06 supp={'max_cheb_radius': 6, 'mean_support_cells_over_nc2': 0.42660361842105265, 'nnz_over_nm': 0.42304314488014944} (461.0s)
+done 844 s; whole-job peak 1212.8 MB

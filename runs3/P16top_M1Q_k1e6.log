@@ -1,0 +1,6 @@
+[<local>\runs3\P16top_M1Q_k1e6.json] n=64516 m=912 condS=2.67e+07 ideal V1affine=1.89e-11 uniform=6.72e-11 smooth=1.66e-04 patch=5.21e-02 fineres=5.8e-09 (112.0s)
+ ell=2 loc V1affine=4.342e-02 uniform=1.539e-02 smooth=2.431e-02 patch=7.575e-02 | diff V1affine=4.34e-02 uniform=1.54e-02 smooth=2.43e-02 patch=5.24e-02 | PhiPsi-I=3.1e-15 kkt=6.2e-12/8.8e-15 cond=2.68e+07/2.05e+05 supp={'max_cheb_radius': 4, 'mean_support_cells_over_nc2': 0.23900082236842105, 'nnz_over_nm': 0.23508162805799296} (179.6s)
+ ell=3 loc V1affine=3.757e-02 uniform=6.689e-03 smooth=1.946e-02 patch=7.200e-02 | diff V1affine=3.76e-02 uniform=6.69e-03 smooth=1.95e-02 patch=4.97e-02 | PhiPsi-I=2.5e-15 kkt=6.0e-12/1.1e-14 cond=2.67e+07/1.74e+05 supp={'max_cheb_radius': 5, 'mean_support_cells_over_nc2': 0.3301809210526316, 'nnz_over_nm': 0.32634254742193697} (420.1s)
+ ell=4 loc V1affine=3.586e-02 uniform=5.445e-03 smooth=1.911e-02 patch=7.093e-02 | diff V1affine=3.59e-02 uniform=5.45e-03 smooth=1.91e-02 patch=4.82e-02 | PhiPsi-I=2.1e-15 kkt=6.1e-12/1.2e-14 cond=2.67e+07/1.76e+05 supp={'max_cheb_radius': 6, 'mean_support_cells_over_nc2': 0.4262266995614035, 'nnz_over_nm': 0.42304314488014944} (588.8s)
+done 1338 s; whole-job peak 1065.1 MB
+exit=0 11:46:03

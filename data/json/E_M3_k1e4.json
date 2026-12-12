@@ -1,0 +1,63 @@
+{
+ "config": {
+  "nf": 256,
+  "nc": 16,
+  "geom": "w32",
+  "strips": [
+   [
+    0.265625,
+    0.296875
+   ],
+   [
+    0.515625,
+    0.546875
+   ],
+   [
+    0.765625,
+    0.796875
+   ]
+  ],
+  "kappa": 10000.0,
+  "mset": "M3",
+  "loads": [
+   "V1affine",
+   "uniform",
+   "smooth",
+   "patch"
+  ],
+  "lifting": "lift2",
+  "corrector_solver": "kkt_solve_general(scaled, 2 refinements)",
+  "global_solver": "GlobalSolve(scaled splu, 2 refinements)",
+  "ideal_ref": "same mesh, Cholesky of S",
+  "code_sha256": {
+   "plate_t1.py": "cbb979d2e4285528447984ad67933371a723682ba37351f28da25f8c3af51b45",
+   "lod.py": "5e7304590f04f18f33a2b446b6f71fcc3cf9b87c9ec304396dfcf33482b744ac",
+   "lift2.py": "c30c203dfd2216beb5a0bacc77400a385bc5579b29b9733f9f8966a2d292026e",
+   "solvers.py": "d9f2d2a72992f72dbde43539d4d306fcfcd09a691934dd0efdcb8c5860167750",
+   "lod2.py": "179b149c3aa1a44e7779d0a7d86327cab094c71ce1e44ffe9480acf6f3934763",
+   "lod3.py": "4b5ec5eaf3b59706dcea51c0a580ce44e51d215a0eeb1080967672ca96e62e2a",
+   "t3_lod.py": "1976a09d8f0b254c56674bde7061b9ccdff21f0fe72af6d209c22ba516eecf27"
+  }
+ },
+ "runs": {},
+ "ref": {
+  "n": 260100,
+  "m": 912,
+  "fine_resid": {
+   "V1affine": 6.1642122059272574e-09,
+   "uniform": 9.449282541472575e-08,
+   "smooth": 5.6261548645724304e-08,
+   "patch": 2.0615947824737856e-08
+  },
+  "condS": 20577718.29546133,
+  "gram_min_eig": 0.2332338263606394,
+  "ideal_err": {
+   "V1affine": 3.885468574985763e-09,
+   "uniform": 2.0346583068527463e-08,
+   "smooth": 0.00017909353445443447,
+   "patch": 0.04990081024206342
+  },
+  "setup_s": 521.0,
+  "peak_rss_MB_after_ref": 437.5
+ }
+}

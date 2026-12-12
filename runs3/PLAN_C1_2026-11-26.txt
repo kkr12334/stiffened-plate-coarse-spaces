@@ -1,0 +1,16 @@
+Predeclared 26 Nov 2026 (about 22:00 IST), before any run of this plan. Agreed item 6 of HANDOVER_PLATE_EXTENSION_2026-11-20.md
+("Decay"), replacing the single-function Table 4 of v1.4.
+
+Script: tools/decay_diag.py (release-1.4 modules read-only). Machine: Kaushik's PC, after the C2 runs (memory).
+
+Runs: H = 1/16, h = 1/128, strips w32 (width H/2, centred), ideal (global) basis, every canonical basis function
+(implemented row-normalized Phi, all owners, cell types c1/cx/cy and piece types p1/ps/pn):
+  M3 at kappa = 1, 1e4, 1e6;  M1Q at kappa = 1e4 (control).
+Quantities per basis function: squared energy fractions over coarse cells beyond distance k = 2, 4, 6,
+  along the strips (|cx - ox| > k), across (|cy - oy| > k) and Chebyshev (max > k).
+Reported: maximum over all functions with owner and type; maxima for cell / piece types and for cell functions
+  in strip rows / off strip rows; medians. The maximum over canonical columns is not an operator-norm estimate
+  and depends on the chosen moment basis; owners near the boundary have fewer distant cells.
+Check: the 'cy' function of cell (8,8) must reproduce Table 4 of v1.4 (along, k = 4 and 6) to two digits for M3
+  at kappa = 1 and 1e4, and for M1Q at 1e4; if not, stop and report.
+Results are reported whichever way they come out. No change of k, regions or sets after seeing results.

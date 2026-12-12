@@ -1,0 +1,48 @@
+{
+ "config": {
+  "mset": "M1",
+  "kappa": 1.0,
+  "strips": [
+   [
+    0.515625,
+    0.546875
+   ]
+  ],
+  "lifting": "lod.truncated_gamblets(radius 1)",
+  "fine solve": "scipy.sparse.linalg.splu(A)",
+  "loads": {
+   "uniform": "1",
+   "smooth": "cos(4.3x)(sin(5.1y)+0.3)"
+  },
+  "code_sha256": {
+   "plate_t1.py": "1e0196d382879321a17204d526ac65caae054d90fa8678f877b60956ad46c6e8",
+   "lod.py": "5e7304590f04f18f33a2b446b6f71fcc3cf9b87c9ec304396dfcf33482b744ac",
+   "lift2.py": "c30c203dfd2216beb5a0bacc77400a385bc5579b29b9733f9f8966a2d292026e",
+   "solvers.py": "d9f2d2a72992f72dbde43539d4d306fcfcd09a691934dd0efdcb8c5860167750",
+   "b_checks.py": "87ab0eefcd874cc7d52721039bcf56dbeeb1baf0ed714fc96f864c652986fd7d",
+   "t3_lod.py": "e8f1b77cfac21693b010b13bd75211c9879c3acbf7ab61054449c1066a9f3904"
+  }
+ },
+ "ratio_RPhi_u": {
+  "h=1/64,H=1/8": {
+   "resid_R_old": 6.019580508466582e-11,
+   "uniform": 21.34766493734248,
+   "smooth": 15.839119169170425
+  },
+  "h=1/128,H=1/16": {
+   "resid_R_old": 2.424495620408216e-10,
+   "uniform": 86.43253278491635,
+   "smooth": 64.57328065649095
+  },
+  "h=1/128,H=1/8": {
+   "resid_R_old": 1.5019290115261382e-09,
+   "uniform": 21.32343026909583,
+   "smooth": 15.820489078814395
+  },
+  "h=1/128,H=1/32": {
+   "resid_R_old": 1.6019948269637906e-10,
+   "uniform": 351.9877405032527,
+   "smooth": 263.28867551510683
+  }
+ }
+}

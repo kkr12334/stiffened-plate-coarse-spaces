@@ -1,0 +1,32 @@
+Discrete witness on one cell (H = 1), free boundary, BFS; piece rows [j0, j1)
+c_a(1e6): direct computation over the discrete kernel at kappa = 10^6; lower bound 10^3 c_w
+
+centred, w=H/4 (r = 16)
+  M1   cell moments  3: exact rank on S_h = 3 of 3 (816 columns) FULL;  c_w = 1.361581e-02  (max |moments of v| = 1.1e-13);  c_a(1e6) = 13.615849, 10^3 c_w = 13.615811, ratio - 1 = 2.75e-06
+  M1Q  cell moments  6: exact rank on S_h = 6 of 6 (816 columns) FULL;  c_w = 9.697072e-03  (max |moments of v| = 5.7e-14);  c_a(1e6) = 9.697097, 10^3 c_w = 9.697072, ratio - 1 = 2.67e-06
+  M1C  cell moments 10: exact rank on S_h = 10 of 10 (816 columns) FULL;  c_w = 2.148818e-03  (max |moments of v| = 2.1e-13);  c_a(1e6) = 2.148832, 10^3 c_w = 2.148818, ratio - 1 = 6.71e-06
+  M2   cell moments  3: exact rank on S_h = 3 of 3 (816 columns) FULL;  c_w = 4.672154e-03  (max |moments of v| = 2.1e-14);  c_a(1e6) = 4.672175, 10^3 c_w = 4.672154, ratio - 1 = 4.43e-06
+
+off-centre, w=H/4 (r = 16)
+  M1   cell moments  3: exact rank on S_h = 3 of 3 (816 columns) FULL;  c_w = 1.853419e-02  (max |moments of v| = 8.8e-13);  c_a(1e6) = 18.534259, 10^3 c_w = 18.534193, ratio - 1 = 3.53e-06
+  M1Q  cell moments  6: exact rank on S_h = 6 of 6 (816 columns) FULL;  c_w = 4.202118e-03  (max |moments of v| = 1.5e-13);  c_a(1e6) = 4.202139, 10^3 c_w = 4.202118, ratio - 1 = 4.89e-06
+  M1C  cell moments 10: exact rank on S_h = 10 of 10 (816 columns) FULL;  c_w = 2.176322e-03  (max |moments of v| = 4.2e-13);  c_a(1e6) = 2.176377, 10^3 c_w = 2.176322, ratio - 1 = 2.51e-05
+  M2   cell moments  3: exact rank on S_h = 3 of 3 (816 columns) FULL;  c_w = 9.733790e-03  (max |moments of v| = 2.1e-14);  c_a(1e6) = 9.733862, 10^3 c_w = 9.733790, ratio - 1 = 7.44e-06
+
+on cell edge, w=H/4 (r = 16)
+  M1   cell moments  3: exact rank on S_h = 3 of 3 (816 columns) FULL;  c_w = 2.594877e-02  (max |moments of v| = 5.3e-13);  c_a(1e6) = 25.948854, 10^3 c_w = 25.948773, ratio - 1 = 3.15e-06
+  M1Q  cell moments  6: exact rank on S_h = 6 of 6 (816 columns) FULL;  c_w = 6.101700e-03  (max |moments of v| = 6.2e-13);  c_a(1e6) = 6.101715, 10^3 c_w = 6.101700, ratio - 1 = 2.58e-06
+  M1C  cell moments 10: exact rank on S_h = 10 of 10 (816 columns) FULL;  c_w = 2.423483e-03  (max |moments of v| = 1.3e-11);  c_a(1e6) = 2.423494, 10^3 c_w = 2.423483, ratio - 1 = 4.60e-06
+  M2   cell moments  3: exact rank on S_h = 3 of 3 (816 columns) FULL;  c_w = 4.740304e-03  (max |moments of v| = 6.8e-14);  c_a(1e6) = 4.740323, 10^3 c_w = 4.740304, ratio - 1 = 4.19e-06
+
+upper half, w=H/2 (r = 16)
+  M1   cell moments  3: exact rank on S_h = 3 of 3 (544 columns) FULL;  c_w = 1.769166e-02  (max |moments of v| = 2.3e-13);  c_a(1e6) = 17.691687, 10^3 c_w = 17.691655, ratio - 1 = 1.81e-06
+  M1Q  cell moments  6: exact rank on S_h = 6 of 6 (544 columns) FULL;  c_w = 3.493821e-03  (max |moments of v| = 9.6e-12);  c_a(1e6) = 3.493846, 10^3 c_w = 3.493821, ratio - 1 = 7.14e-06
+  M1C  cell moments 10: exact rank on S_h = 10 of 10 (544 columns) FULL;  c_w = 7.461403e-04  (max |moments of v| = 2.4e-10);  c_a(1e6) = 0.746152, 10^3 c_w = 0.746140, ratio - 1 = 1.61e-05
+  M2   cell moments  3: exact rank on S_h = 3 of 3 (544 columns) FULL;  c_w = 1.041526e-02  (max |moments of v| = 5.5e-14);  c_a(1e6) = 10.415340, 10^3 c_w = 10.415258, ratio - 1 = 7.95e-06
+
+cell of Table 1, w=H/2 centred (r = 8)
+  M1   cell moments  3: exact rank on S_h = 3 of 3 (144 columns) FULL;  c_w = 6.981644e-03  (max |moments of v| = 1.1e-15);  c_a(1e6) = 6.981706, 10^3 c_w = 6.981644, ratio - 1 = 8.89e-06
+  M2   cell moments  3: exact rank on S_h = 3 of 3 (144 columns) FULL;  c_w = 5.209452e-03  (max |moments of v| = 3.0e-16);  c_a(1e6) = 5.209469, 10^3 c_w = 5.209452, ratio - 1 = 3.29e-06
+
+largest |c_a(1e6) / (10^3 c_w) - 1| = 2.51e-05

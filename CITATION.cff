@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this archive."
+title: "Contrast-robust localization of energy-minimizing coarse spaces for stiffened Kirchhoff plates: code and run records"
+type: software
+authors:
+  - family-names: "Ranjan"
+    given-names: "Kumar Kaushik"
+    affiliation: "Department of Mechanical Engineering, Tolani Maritime Institute"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+doi: "10.5281/zenodo.25109157"
+repository-code: "https://github.com/kkr12334/stiffened-plate-coarse-spaces"
+keywords:
+  - "numerical homogenization"
+  - "localized orthogonal decomposition"
+  - "high contrast"
+  - "Kirchhoff plate"
+  - "Bogner-Fox-Schmit element"
+  - "operator-adapted wavelets"
+abstract: "Code and run records for the article \"Contrast-robust localization of energy-minimizing coarse spaces for stiffened Kirchhoff plates\". The article shows which measurement functionals make energy-minimizing (LOD/gamblet-type) coarse spaces for a clamped Kirchhoff plate with high-contrast stiffener strips localize independently of the contrast, constructs a contrast-stable local lifting into the C1 Bogner-Fox-Schmit space, and proves a qualitative localization theorem. The archive contains the solver (Python, numpy and scipy), one JSON record per run with the source hashes, the script that regenerates the tables from the records, exact-arithmetic certificates for two interpolation constants."
+preferred-citation:
+  type: unpublished
+  title: "Contrast-robust localization of energy-minimizing coarse spaces for stiffened Kirchhoff plates"
+  authors:
+    - family-names: "Ranjan"
+      given-names: "Kumar Kaushik"
+      affiliation: "Department of Mechanical Engineering, Tolani Maritime Institute"
+  year: 2026
+  notes: "Preprint"

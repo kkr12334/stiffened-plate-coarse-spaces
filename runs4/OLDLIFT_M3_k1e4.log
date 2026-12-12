@@ -1,0 +1,8 @@
+H=1/16: ||R_old Phi u||/||u|| = {'uniform': 46.17467251507176, 'smooth': 28.408565869743732}
+ ell=3 loc V1affine=1.138e-01 uniform=4.392e-01 smooth=2.745e-01 patch=1.850e-01 supp={'max_cheb_radius': 4, 'mean_support_cells_over_nc2': 0.23900082236842105, 'nnz_over_nm': 0.23508162805799296} (144.2s)
+ ell=4 loc V1affine=5.066e-02 uniform=2.301e-01 smooth=1.364e-01 patch=1.033e-01 supp={'max_cheb_radius': 5, 'mean_support_cells_over_nc2': 0.3301809210526316, 'nnz_over_nm': 0.32634254742193697} (263.8s)
+  H=1/16 done (512 s)
+H=1/8: ||R_old Phi u||/||u|| = {'uniform': 11.479241264475654, 'smooth': 7.047791830565185}
+  H=1/8 done (34 s)
+H=1/32: ||R_old Phi u||/||u|| = {'uniform': 188.79498885532362, 'smooth': 116.38051061379403}
+  H=1/32 done (25 s)

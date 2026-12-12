@@ -1,0 +1,3 @@
+[../runs2/P32_128_M3_k1e4_l2.json] n=64516 m=3648 condS=6.98e+08 ideal V1affine=1.99e-08 uniform=4.25e-08 smooth=1.26e-05 patch=3.52e-03 fineres=5.6e-09 (590.8s)
+ ell=2 loc V1affine=1.109e-02 uniform=1.049e-02 smooth=1.060e-02 patch=1.205e-02 | diff V1affine=1.11e-02 uniform=1.05e-02 smooth=1.06e-02 patch=1.07e-02 | PhiPsi-I=1.6e-15 kkt=8.3e-16/4.0e-16 cond=6.98e+08/1.37e+07 supp={'max_cheb_radius': 4, 'mean_support_cells_over_nc2': 0.06930381373355263, 'nnz_over_nm': 0.06628299756051266} (589.2s)
+done 1266 s; whole-job peak 1768.8 MB

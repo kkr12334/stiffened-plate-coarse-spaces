@@ -1,0 +1,23 @@
+Predeclared 30 Nov 2026 (about 10:45 IST), before any run of this plan. Kaushik's go-ahead: "will you run or should I use
+kaggle" (30 Nov), after the verdict of 27 Nov proposing these two checks. Machine: Kaushik's PC (Windows, go_cert_p0 venv).
+Release-1.4 solver files unchanged; launchers tools/run_t3_win.py (extra geometry) and tools/run_nu_static.py (nu).
+
+C3. Placement without splitting (review item 5).
+  Geometry 'w32top': the three width-1/32 strips moved up by H/4 inside their own coarse rows at H = 1/16:
+  [36/128,40/128], [68/128,72/128], [100/128,104/128]; each fills the upper half of one coarse row (off-centre, not split).
+  This is the same in-cell placement as at H = 1/32, with H, coarse dimension and the one-row strips of H = 1/16.
+  H = 1/16, h = 1/128, sets M1Q and M3, kappa in {1, 1e4, 1e6}, ell = 2,3,4, uniform and smooth loads.
+  Criterion (as C2): contrast-robust in the tested range if at every ell and both loads the kappa = 1e6 error is within a
+  factor 3 of the kappa = 1 error. Reported also: M1Q/M3 ratios at each kappa.
+  Reading fixed in advance: if M1Q is robust here (as at H = 1/32), in-cell placement suffices to explain its recovery;
+  if M1Q degrades here as in the centred runs, the recovery at H = 1/32 needs the two-row splitting or the mesh change.
+  Anything in between is reported as it is.
+
+C4. Poisson ratio nu = 0.3 (review item 7b).
+  Gate: tools/run_nu_static.py with PLATE_NU = 0 must reproduce the published smoke test (H = 1/16, h = 1/128, w32,
+  kappa 1e4, M3, ell 3: uniform 3.586e-3, smooth 3.994e-3) to the printed digits; otherwise stop and report.
+  Runs: PLATE_NU = 0.3, isotropic strip of the same material (d11 = d22 = d66 = d12 = kappa), H = 1/16, h = 1/128,
+  centred strips w32, sets M1Q and M3, kappa in {1, 1e4, 1e6}, ell = 3,4, uniform and smooth loads.
+  Reported against the nu = 0 values of Table 6 (homogeneous controls), with the same ratio-to-kappa=1 statistic.
+
+No change of geometry, loads, radii or criterion after seeing results. Results reported whichever way they come out.

@@ -1,0 +1,5 @@
+[<local>\runs3\NU00_M3_k1e4.json] n=64516 m=912 condS=1.80e+07 ideal V1affine=6.88e-10 uniform=2.74e-09 smooth=1.79e-04 patch=4.99e-02 fineres=5.6e-09 (98.7s)
+ ell=3 loc V1affine=3.959e-03 uniform=3.586e-03 smooth=3.994e-03 patch=5.032e-02 | diff V1affine=3.96e-03 uniform=3.59e-03 smooth=3.95e-03 patch=4.97e-03 | PhiPsi-I=1.7e-15 kkt=3.0e-15/4.0e-15 cond=1.80e+07/5.42e+04 supp={'max_cheb_radius': 5, 'mean_support_cells_over_nc2': 0.3301809210526316, 'nnz_over_nm': 0.3263425134306409} (323.0s)
+done 458 s; whole-job peak 1065.6 MB
+config_plate recorded {'nu': 0.0, 'plate_class': 'nu03.NuPlate, isotropic strip d11=d22=d66=d12=kappa', 'cell_stiffness': 'kt4.cell_stiffness_ortho', 'nu03_sha256': '6418e13fef890110f9731581974cd0b1f4b614827ed6cc26554d61a1355e6fca'}
+exit=0 10:46:50

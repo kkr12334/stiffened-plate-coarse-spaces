@@ -1,0 +1,288 @@
+{
+ "config": {
+  "nf": 128,
+  "nc": 16,
+  "kappa": 1000000.0,
+  "mset": "M1Q",
+  "geom": "w32",
+  "strips": [
+   [
+    0.265625,
+    0.296875
+   ],
+   [
+    0.515625,
+    0.546875
+   ],
+   [
+    0.765625,
+    0.796875
+   ]
+  ],
+  "tails": "squared energy fractions over coarse cells",
+  "basis": "ideal: argmin a(psi,psi) s.t. Phi psi = e_j, implemented row-normalized Phi"
+ },
+ "m": 912,
+ "n": 64516,
+ "PhiPsi_minus_I": 1.580342533225032e-08,
+ "summary": {
+  "all": {
+   "count": 912,
+   "along_k2": {
+    "max": 0.006283730897714727,
+    "median": 0.000521055490359912,
+    "argmax_owner": [
+     8,
+     12
+    ],
+    "argmax_label": "c1"
+   },
+   "across_k2": {
+    "max": 0.0012264159533217295,
+    "median": 0.00041703492455390316,
+    "argmax_owner": [
+     12,
+     4
+    ],
+    "argmax_label": "cy"
+   },
+   "cheb_k2": {
+    "max": 0.006761910868618913,
+    "median": 0.001128824102008518,
+    "argmax_owner": [
+     7,
+     4
+    ],
+    "argmax_label": "cyy"
+   },
+   "along_k4": {
+    "max": 0.0010461602116600874,
+    "median": 4.059667192382867e-06,
+    "argmax_owner": [
+     7,
+     12
+    ],
+    "argmax_label": "cy"
+   },
+   "across_k4": {
+    "max": 3.3606151709250365e-06,
+    "median": 6.333944419405562e-07,
+    "argmax_owner": [
+     0,
+     8
+    ],
+    "argmax_label": "cy"
+   },
+   "cheb_k4": {
+    "max": 0.0010486995362662375,
+    "median": 5.059210966565018e-06,
+    "argmax_owner": [
+     7,
+     8
+    ],
+    "argmax_label": "cy"
+   },
+   "along_k6": {
+    "max": 0.00041657260741061116,
+    "median": 3.7518446470085295e-07,
+    "argmax_owner": [
+     7,
+     12
+    ],
+    "argmax_label": "cy"
+   },
+   "across_k6": {
+    "max": 8.344955352934262e-09,
+    "median": 1.7308502595282442e-09,
+    "argmax_owner": [
+     14,
+     8
+    ],
+    "argmax_label": "cy"
+   },
+   "cheb_k6": {
+    "max": 0.0004165762426738703,
+    "median": 3.7765267934280014e-07,
+    "argmax_owner": [
+     7,
+     12
+    ],
+    "argmax_label": "cy"
+   }
+  },
+  "cell": {
+   "count": 912,
+   "along_k2": {
+    "max": 0.006283730897714727,
+    "median": 0.000521055490359912,
+    "argmax_owner": [
+     8,
+     12
+    ],
+    "argmax_label": "c1"
+   },
+   "across_k2": {
+    "max": 0.0012264159533217295,
+    "median": 0.00041703492455390316,
+    "argmax_owner": [
+     12,
+     4
+    ],
+    "argmax_label": "cy"
+   },
+   "cheb_k2": {
+    "max": 0.006761910868618913,
+    "median": 0.001128824102008518,
+    "argmax_owner": [
+     7,
+     4
+    ],
+    "argmax_label": "cyy"
+   },
+   "along_k4": {
+    "max": 0.0010461602116600874,
+    "median": 4.059667192382867e-06,
+    "argmax_owner": [
+     7,
+     12
+    ],
+    "argmax_label": "cy"
+   },
+   "across_k4": {
+    "max": 3.3606151709250365e-06,
+    "median": 6.333944419405562e-07,
+    "argmax_owner": [
+     0,
+     8
+    ],
+    "argmax_label": "cy"
+   },
+   "cheb_k4": {
+    "max": 0.0010486995362662375,
+    "median": 5.059210966565018e-06,
+    "argmax_owner": [
+     7,
+     8
+    ],
+    "argmax_label": "cy"
+   },
+   "along_k6": {
+    "max": 0.00041657260741061116,
+    "median": 3.7518446470085295e-07,
+    "argmax_owner": [
+     7,
+     12
+    ],
+    "argmax_label": "cy"
+   },
+   "across_k6": {
+    "max": 8.344955352934262e-09,
+    "median": 1.7308502595282442e-09,
+    "argmax_owner": [
+     14,
+     8
+    ],
+    "argmax_label": "cy"
+   },
+   "cheb_k6": {
+    "max": 0.0004165762426738703,
+    "median": 3.7765267934280014e-07,
+    "argmax_owner": [
+     7,
+     12
+    ],
+    "argmax_label": "cy"
+   }
+  },
+  "cell_off_strip_row": {
+   "count": 912,
+   "along_k2": {
+    "max": 0.006283730897714727,
+    "median": 0.000521055490359912,
+    "argmax_owner": [
+     8,
+     12
+    ],
+    "argmax_label": "c1"
+   },
+   "across_k2": {
+    "max": 0.0012264159533217295,
+    "median": 0.00041703492455390316,
+    "argmax_owner": [
+     12,
+     4
+    ],
+    "argmax_label": "cy"
+   },
+   "cheb_k2": {
+    "max": 0.006761910868618913,
+    "median": 0.001128824102008518,
+    "argmax_owner": [
+     7,
+     4
+    ],
+    "argmax_label": "cyy"
+   },
+   "along_k4": {
+    "max": 0.0010461602116600874,
+    "median": 4.059667192382867e-06,
+    "argmax_owner": [
+     7,
+     12
+    ],
+    "argmax_label": "cy"
+   },
+   "across_k4": {
+    "max": 3.3606151709250365e-06,
+    "median": 6.333944419405562e-07,
+    "argmax_owner": [
+     0,
+     8
+    ],
+    "argmax_label": "cy"
+   },
+   "cheb_k4": {
+    "max": 0.0010486995362662375,
+    "median": 5.059210966565018e-06,
+    "argmax_owner": [
+     7,
+     8
+    ],
+    "argmax_label": "cy"
+   },
+   "along_k6": {
+    "max": 0.00041657260741061116,
+    "median": 3.7518446470085295e-07,
+    "argmax_owner": [
+     7,
+     12
+    ],
+    "argmax_label": "cy"
+   },
+   "across_k6": {
+    "max": 8.344955352934262e-09,
+    "median": 1.7308502595282442e-09,
+    "argmax_owner": [
+     14,
+     8
+    ],
+    "argmax_label": "cy"
+   },
+   "cheb_k6": {
+    "max": 0.0004165762426738703,
+    "median": 3.7765267934280014e-07,
+    "argmax_owner": [
+     7,
+     12
+    ],
+    "argmax_label": "cy"
+   }
+  }
+ },
+ "check_cy_8_8": {
+  "along_k2": 0.0017335058589209914,
+  "along_k4": 0.0010460300380075028,
+  "along_k6": 0.00041651991630679857
+ },
+ "time_s": 98.1
+}

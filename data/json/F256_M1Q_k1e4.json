@@ -1,0 +1,111 @@
+{
+ "config": {
+  "nf": 256,
+  "nc": 16,
+  "geom": "w64",
+  "strips": [
+   [
+    0.2734375,
+    0.2890625
+   ],
+   [
+    0.5234375,
+    0.5390625
+   ],
+   [
+    0.7734375,
+    0.7890625
+   ]
+  ],
+  "kappa": 10000.0,
+  "mset": "M1Q",
+  "loads": [
+   "V1affine",
+   "uniform",
+   "smooth",
+   "patch"
+  ],
+  "lifting": "lift2",
+  "corrector_solver": "kkt_solve_general(scaled, 2 refinements)",
+  "global_solver": "GlobalSolve(scaled splu, 2 refinements)",
+  "ideal_ref": "same mesh, Cholesky of S",
+  "code_sha256": {
+   "plate_t1.py": "cbb979d2e4285528447984ad67933371a723682ba37351f28da25f8c3af51b45",
+   "lod.py": "5e7304590f04f18f33a2b446b6f71fcc3cf9b87c9ec304396dfcf33482b744ac",
+   "lift2.py": "c30c203dfd2216beb5a0bacc77400a385bc5579b29b9733f9f8966a2d292026e",
+   "solvers.py": "d9f2d2a72992f72dbde43539d4d306fcfcd09a691934dd0efdcb8c5860167750",
+   "lod2.py": "179b149c3aa1a44e7779d0a7d86327cab094c71ce1e44ffe9480acf6f3934763",
+   "lod3.py": "4b5ec5eaf3b59706dcea51c0a580ce44e51d215a0eeb1080967672ca96e62e2a",
+   "t3_lod.py": "122ea22d67bb52fad08f2f379d6f042f1363bdea12cb1ddd366ad742bbd861ba"
+  }
+ },
+ "runs": {
+  "3": {
+   "PhiPsi_minus_I": 3.552713678800501e-15,
+   "condAH_raw": 501246.5758138545,
+   "condAH_scaled": 74915.94801641516,
+   "err_loc": {
+    "V1affine": 0.07921828368291504,
+    "uniform": 0.021836226619112012,
+    "smooth": 0.06578048409218894,
+    "patch": 0.12971403801133305
+   },
+   "err_ideal": {
+    "V1affine": 6.648881689435624e-09,
+    "uniform": 3.529541701331412e-08,
+    "smooth": 0.00015452697769143396,
+    "patch": 0.04451117654421716
+   },
+   "err_diff": {
+    "V1affine": 0.07921828370481827,
+    "uniform": 0.02183622656859273,
+    "smooth": 0.06577988759178036,
+    "patch": 0.12169940367108964
+   },
+   "support": {
+    "max_cheb_radius": 5,
+    "mean_support_cells_over_nc2": 0.3301809210526316,
+    "nnz_over_nm": 0.3282664562212914
+   },
+   "kkt_resid": 3.29132792876986e-12,
+   "kkt_resid_scaled": 4.3821281913676055e-14,
+   "patch_unknowns_max": 49284,
+   "basis_time_s": 2746.5,
+   "time_s": 2800.4,
+   "basis_routine": "lod3.lod_basis_lean",
+   "peak_rss_MB_after_basis": 4160.7,
+   "peak_rss_MB_after_eval": 4160.7
+  }
+ },
+ "ref": {
+  "n": 260100,
+  "m": 912,
+  "fine_resid": {
+   "V1affine": 8.133532779871609e-09,
+   "uniform": 1.297704046353703e-07,
+   "smooth": 7.30924323996694e-08,
+   "patch": 2.7790823229597082e-08
+  },
+  "condS": 505787.93408815283,
+  "gram_min_eig": 0.17320546767644138,
+  "ideal_err": {
+   "V1affine": 6.648881689435624e-09,
+   "uniform": 3.529541701331412e-08,
+   "smooth": 0.00015452697769143396,
+   "patch": 0.04451117654421716
+  },
+  "setup_s": 559.6,
+  "peak_rss_MB_after_ref": 265.0
+ },
+ "R_info": {
+  "resid_Rt_local": 1.4037695372571932e-06,
+  "resid_Rt_local_scaled": 6.299829899224503e-15,
+  "resid_B_local": 4.273096891819394e-07,
+  "resid_B_local_scaled": 1.5319282697721321e-15,
+  "PhiR_minus_I": 2.55351295663786e-15,
+  "Rt_patch_unknowns_max": 9604,
+  "nnz_R": 19692480,
+  "time_s": 303.2,
+  "peak_rss_MB_after_R": 4160.7
+ }
+}

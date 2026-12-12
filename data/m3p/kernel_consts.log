@@ -1,0 +1,33 @@
+c_a on one cell (H = 1), r = 16; strip rows [j0, j1); columns kappa = [1, 100.0, 10000.0, 1000000.0]
+
+centred, w=H/4
+  M1   dim  3  6.320e-02  1.402e-01  1.362e+00  1.362e+01   d log c / d log kappa (1e4->1e6) = +0.500
+  M1Q  dim  6  2.584e-02  9.957e-02  9.700e-01  9.697e+00   d log c / d log kappa (1e4->1e6) = +0.500
+  M1C  dim 10  1.420e-02  3.699e-02  2.150e-01  2.149e+00   d log c / d log kappa (1e4->1e6) = +0.500
+  M2   dim  5  6.320e-02  4.880e-02  4.674e-01  4.672e+00   d log c / d log kappa (1e4->1e6) = +0.500
+  M3   dim  6  6.320e-02  4.470e-02  4.470e-02  4.470e-02   d log c / d log kappa (1e4->1e6) = -0.000
+  M3P  dim  3  6.757e-02  4.470e-02  4.470e-02  4.470e-02   d log c / d log kappa (1e4->1e6) = -0.000
+
+off-centre, w=H/4
+  M1   dim  3  6.320e-02  1.927e-01  1.854e+00  1.853e+01   d log c / d log kappa (1e4->1e6) = +0.500
+  M1Q  dim  6  2.584e-02  4.404e-02  4.204e-01  4.202e+00   d log c / d log kappa (1e4->1e6) = +0.500
+  M1C  dim 10  1.420e-02  2.699e-02  2.182e-01  2.176e+00   d log c / d log kappa (1e4->1e6) = +0.499
+  M2   dim  5  4.470e-02  1.046e-01  9.741e-01  9.734e+00   d log c / d log kappa (1e4->1e6) = +0.500
+  M3   dim  6  4.470e-02  4.470e-02  4.470e-02  4.470e-02   d log c / d log kappa (1e4->1e6) = -0.000
+  M3P  dim  3  1.451e-01  1.115e-01  1.111e-01  1.111e-01   d log c / d log kappa (1e4->1e6) = -0.000
+
+on cell edge, w=H/4
+  M1   dim  3  6.320e-02  2.674e-01  2.596e+00  2.595e+01   d log c / d log kappa (1e4->1e6) = +0.500
+  M1Q  dim  6  2.584e-02  6.261e-02  6.103e-01  6.102e+00   d log c / d log kappa (1e4->1e6) = +0.500
+  M1C  dim 10  1.420e-02  2.992e-02  2.425e-01  2.423e+00   d log c / d log kappa (1e4->1e6) = +0.500
+  M2   dim  5  4.470e-02  4.947e-02  4.742e-01  4.740e+00   d log c / d log kappa (1e4->1e6) = +0.500
+  M3   dim  6  4.470e-02  4.470e-02  4.470e-02  4.470e-02   d log c / d log kappa (1e4->1e6) = +0.000
+  M3P  dim  3  2.005e-01  1.604e-01  1.600e-01  1.600e-01   d log c / d log kappa (1e4->1e6) = -0.000
+
+upper half, w=H/2
+  M1   dim  3  6.320e-02  1.809e-01  1.770e+00  1.769e+01   d log c / d log kappa (1e4->1e6) = +0.500
+  M1Q  dim  6  2.584e-02  4.149e-02  3.496e-01  3.494e+00   d log c / d log kappa (1e4->1e6) = +0.500
+  M1C  dim 10  1.420e-02  2.472e-02  7.473e-02  7.462e-01   d log c / d log kappa (1e4->1e6) = +0.500
+  M2   dim  5  4.470e-02  1.122e-01  1.042e+00  1.042e+01   d log c / d log kappa (1e4->1e6) = +0.500
+  M3   dim  6  4.470e-02  4.470e-02  4.470e-02  4.470e-02   d log c / d log kappa (1e4->1e6) = -0.000
+  M3P  dim  3  1.283e-01  7.187e-02  7.111e-02  7.110e-02   d log c / d log kappa (1e4->1e6) = -0.000

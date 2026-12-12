@@ -1,0 +1,157 @@
+{
+ "config": {
+  "nf": 128,
+  "nc": 16,
+  "geom": "w32",
+  "strips": [
+   [
+    0.265625,
+    0.296875
+   ],
+   [
+    0.515625,
+    0.546875
+   ],
+   [
+    0.765625,
+    0.796875
+   ]
+  ],
+  "kappa": 1000000.0,
+  "mset": "M3",
+  "loads": [
+   "V1affine",
+   "uniform",
+   "smooth",
+   "patch"
+  ],
+  "lifting": "lift2",
+  "corrector_solver": "kkt_solve_general(scaled, 2 refinements)",
+  "global_solver": "GlobalSolve(scaled splu, 2 refinements)",
+  "ideal_ref": "same mesh, Cholesky of S",
+  "coarse_solver": "Cholesky of the raw coarse matrix A_H (no diagonal scaling)",
+  "code_sha256": {
+   "plate_t1.py": "cbb979d2e4285528447984ad67933371a723682ba37351f28da25f8c3af51b45",
+   "lod.py": "5e7304590f04f18f33a2b446b6f71fcc3cf9b87c9ec304396dfcf33482b744ac",
+   "lift2.py": "c30c203dfd2216beb5a0bacc77400a385bc5579b29b9733f9f8966a2d292026e",
+   "solvers.py": "d9f2d2a72992f72dbde43539d4d306fcfcd09a691934dd0efdcb8c5860167750",
+   "lod2.py": "179b149c3aa1a44e7779d0a7d86327cab094c71ce1e44ffe9480acf6f3934763",
+   "lod3.py": "4b5ec5eaf3b59706dcea51c0a580ce44e51d215a0eeb1080967672ca96e62e2a",
+   "t3_lod.py": "e8f1b77cfac21693b010b13bd75211c9879c3acbf7ab61054449c1066a9f3904"
+  }
+ },
+ "runs": {
+  "3": {
+   "PhiPsi_minus_I": 1.5543122344752192e-15,
+   "condAH_raw": 1663388318.9297333,
+   "condAH_scaled": 47636.85873294427,
+   "err_loc": {
+    "V1affine": 0.004033003841323468,
+    "uniform": 0.003959022916114662,
+    "smooth": 0.004179643884611258,
+    "patch": 0.05127599685840412
+   },
+   "err_ideal": {
+    "V1affine": 7.719128231265539e-11,
+    "uniform": 4.247255385652158e-10,
+    "smooth": 0.0001888319166344614,
+    "patch": 0.05084536229794474
+   },
+   "err_diff": {
+    "V1affine": 0.004033003841321544,
+    "uniform": 0.003959022916075007,
+    "smooth": 0.0041343464630545475,
+    "patch": 0.005171493084239987
+   },
+   "support": {
+    "max_cheb_radius": 5,
+    "mean_support_cells_over_nc2": 0.3301809210526316,
+    "nnz_over_nm": 0.32634254742193697
+   },
+   "kkt_resid": 3.4418723117788526e-15,
+   "kkt_resid_scaled": 4.4054989235884846e-15,
+   "patch_unknowns_max": 12100,
+   "basis_time_s": 335.2,
+   "time_s": 353.8,
+   "basis_routine": "lod3.lod_basis_lean",
+   "peak_rss_MB_after_basis": 1061.4,
+   "peak_rss_MB_after_eval": 1061.4
+  },
+  "4": {
+   "PhiPsi_minus_I": 1.5543122344752192e-15,
+   "condAH_raw": 1663232097.34293,
+   "condAH_scaled": 47635.20345900315,
+   "err_loc": {
+    "V1affine": 0.0006107013843916505,
+    "uniform": 0.00020681658760537256,
+    "smooth": 0.0002694578545147908,
+    "patch": 0.05087342566945742
+   },
+   "err_ideal": {
+    "V1affine": 7.719128231265539e-11,
+    "uniform": 4.247255385652158e-10,
+    "smooth": 0.0001888319166344614,
+    "patch": 0.05084536229794474
+   },
+   "err_diff": {
+    "V1affine": 0.0006107013843899044,
+    "uniform": 0.000206816587636118,
+    "smooth": 0.00020036987631974013,
+    "patch": 0.0009567697637034789
+   },
+   "support": {
+    "max_cheb_radius": 6,
+    "mean_support_cells_over_nc2": 0.42660361842105265,
+    "nnz_over_nm": 0.4230431278845014
+   },
+   "kkt_resid": 3.4401990403129852e-15,
+   "kkt_resid_scaled": 4.2905825626263656e-15,
+   "patch_unknowns_max": 20164,
+   "basis_time_s": 581.9,
+   "time_s": 600.7,
+   "basis_routine": "lod3.lod_basis_lean",
+   "peak_rss_MB_after_basis": 1061.4,
+   "peak_rss_MB_after_eval": 1061.4
+  }
+ },
+ "ref": {
+  "n": 64516,
+  "m": 912,
+  "fine_resid": {
+   "V1affine": 4.4728349109620696e-10,
+   "uniform": 6.666373630759904e-09,
+   "smooth": 3.64458073547176e-09,
+   "patch": 1.4201212060979033e-09
+  },
+  "condS": 1663216575.3265822,
+  "gram_min_eig": 0.17545102704666068,
+  "ideal_err": {
+   "V1affine": 7.719128231265539e-11,
+   "uniform": 4.247255385652158e-10,
+   "smooth": 0.0001888319166344614,
+   "patch": 0.05084536229794474
+  },
+  "setup_s": 112.0,
+  "peak_rss_MB_ref_stage": 754.3,
+  "peak_rss_MB_after_ref": 754.3
+ },
+ "R_info": {
+  "resid_Rt_local": 4.64960966938416e-05,
+  "resid_Rt_local_scaled": 4.778789708715443e-16,
+  "resid_B_local": 7.606490081101089e-05,
+  "resid_B_local_scaled": 3.9580561964321864e-16,
+  "PhiR_minus_I": 1.2212453270876722e-15,
+  "Rt_patch_unknowns_max": 2500,
+  "nnz_R": 4790002,
+  "time_s": 38.3,
+  "peak_rss_MB_after_R": 1061.4
+ },
+ "peak_rss_MB_whole_job": 1061.4,
+ "total_s": 1105.7,
+ "config_plate": {
+  "nu": 0.3,
+  "plate_class": "nu03.NuPlate, isotropic strip d11=d22=d66=d12=kappa",
+  "cell_stiffness": "kt4.cell_stiffness_ortho",
+  "nu03_sha256": "6418e13fef890110f9731581974cd0b1f4b614827ed6cc26554d61a1355e6fca"
+ }
+}

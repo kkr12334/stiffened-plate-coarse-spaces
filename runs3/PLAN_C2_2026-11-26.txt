@@ -1,0 +1,21 @@
+Predeclared 26 Nov 2026, before any run of this plan (Kaushik approved the check run in the project chat, "ok start", 12:23 UTC).
+Machine: Kaushik's PC (Windows, go_cert_p0 venv), launcher tools/run_t3_win.py, release-1.4 code unchanged.
+
+0. Environment check (smoke test of release 1.1 README): H = 1/16, h = 1/128, w32, kappa 1e4, M3, ell 3.
+   Pass if err_loc uniform = 3.586e-3 and smooth = 3.994e-3 to the printed digits (S128_M3_k1e4.json).
+   If it fails, stop and report; no C2 run is used.
+
+1. C2 contrast check at the off-centre configuration:
+   H = 1/32, h = 1/128, fixed physical strips w32 = [17/64,19/64],[33/64,35/64],[49/64,51/64] (as runs2/H32_*),
+   kappa in {1, 1e6}, sets M1Q and M3, ell = 2,3,4,5. Loads reported: uniform (primary) and smooth.
+   Existing kappa = 1e4 records runs2/H32_128_{M1Q,M3}_k1e4.json complete the kappa scan.
+
+Criterion (from run A of a working note of 20 November 2026, restricted to H = 1/32):
+   a set is called contrast-robust in the tested range if, at every ell = 2..5 and for both loads,
+   its kappa = 1e6 error is within a factor 3 of its kappa = 1 error.
+   Prediction: M3 robust. M1Q: the one-cell kernel constant grows like kappa^(1/2) in every placement,
+   so M1Q is predicted not robust, but its H = 1/32, kappa = 1e4 errors did not stall; the outcome is open.
+   Also reported: first tested radius reaching uniform-load error 1e-3 for each (set, kappa).
+
+Results are reported whichever way they come out. No change of geometry, loads, radii or criterion after
+seeing results. ell = 6 is not run. h = 1/256 is not part of this plan.

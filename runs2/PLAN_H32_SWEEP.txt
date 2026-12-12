@@ -1,0 +1,6 @@
+Predeclared 19 Nov 2026 20:55 IST, before any sweep result:
+H-refinement sweep, fixed physical strips [17/64,19/64],[33/64,35/64],[49/64,51/64].
+H = 1/32, h = 1/128 (matched with existing H = 1/16, h = 1/128 records), kappa = 1e4, sets M1Q and M3, ell = 2,3,4,5.
+Loads reported: uniform (primary localization diagnostic) and smooth.
+Tolerance: relative uniform-load energy error 1e-3; report first tested radius meeting it, else "not reached in tested radii".
+ell = 6 only if ell = 5 leaves a material question unresolved. No change of geometry or load after seeing results.

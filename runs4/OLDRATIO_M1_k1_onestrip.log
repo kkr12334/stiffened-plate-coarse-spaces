@@ -1,0 +1,4 @@
+h=1/64 H=1/8: uniform 21.35, smooth 15.84
+h=1/128 H=1/16: uniform 86.43, smooth 64.57
+h=1/128 H=1/8: uniform 21.32, smooth 15.82
+h=1/128 H=1/32: uniform 351.99, smooth 263.29

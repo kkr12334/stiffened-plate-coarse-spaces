@@ -1,0 +1,4 @@
+{"m": 912, "PhiPsi-I": 1.172260529971967e-06, "check": {"along_k2": 0.00021519901575589763, "along_k4": 2.5281157924810046e-07, "along_k6": 4.976177081679076e-10}, "time_s": 112.9}
+all 912 along2=1.5e-03 across2=1.3e-03 along4=7.7e-06 across4=4.9e-06 along6=4.1e-08 across6=2.1e-08
+cell 912 along2=1.5e-03 across2=1.3e-03 along4=7.7e-06 across4=4.9e-06 along6=4.1e-08 across6=2.1e-08
+cell_off_strip_row 912 along2=1.5e-03 across2=1.3e-03 along4=7.7e-06 across4=4.9e-06 along6=4.1e-08 across6=2.1e-08

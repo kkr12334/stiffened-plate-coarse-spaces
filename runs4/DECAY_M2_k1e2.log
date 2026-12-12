@@ -1,0 +1,6 @@
+{"m": 864, "PhiPsi-I": 7.551899947113348e-07, "check": {"along_k2": 0.0002791085328966887, "along_k4": 2.190778446518821e-07, "along_k6": 1.8101713348303603e-10}, "time_s": 105.0}
+all 864 along2=1.5e-03 across2=1.1e-03 along4=7.8e-06 across4=3.7e-06 along6=4.3e-08 across6=1.8e-08
+cell 768 along2=1.5e-03 across2=1.1e-03 along4=7.8e-06 across4=3.7e-06 along6=4.1e-08 across6=1.8e-08
+piece 96 along2=1.1e-03 across2=7.5e-04 along4=6.7e-06 across4=1.4e-06 along6=4.3e-08 across6=7.1e-09
+cell_in_strip_row 144 along2=2.8e-04 across2=1.1e-03 along4=2.2e-07 across4=3.7e-06 along6=1.8e-10 across6=1.8e-08
+cell_off_strip_row 624 along2=1.5e-03 across2=9.8e-04 along4=7.8e-06 across4=2.1e-06 along6=4.1e-08 across6=1.2e-08
